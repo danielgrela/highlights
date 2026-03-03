@@ -1,0 +1,17 @@
+# REGLAS DEL STORAGE FIREBASE
+
+rules_version = '2';
+service firebase.storage {
+match /b/{bucket}/o {
+match /profile_pics/{fileName} {
+allow read: if request.auth != null;
+allow write: if request.auth != null
+&& fileName == request.auth.uid + ".jpg";
+}
+
+        match /{allPaths=\*\*} {
+        allow read, write: if false;
+        }
+    }
+
+}

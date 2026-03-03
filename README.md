@@ -1,50 +1,27 @@
-# Welcome to your Expo app 👋
+# Highlights (Proyecto cancelado)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Estado del proyecto
 
-## Get started
+Este proyecto se encuentra **cancelado** y **sin finalizar**.  
+La versión publicada en este repositorio corresponde a un estado **incompleto**, conservado con fines de revisión técnica.
 
-1. Install dependencies
+## Objetivo de este repositorio
 
-   ```bash
-   npm install
-   ```
+Este código se comparte como muestra de trabajo en progreso para que posibles reclutadores, colaboradores o equipos técnicos puedan:
 
-2. Start the app
+- revisar la estructura general del proyecto,
+- evaluar decisiones de arquitectura y organización,
+- analizar la implementación parcial existente.
 
-   ```bash
-   npx expo start
-   ```
+## Carpeta FIREBASE
 
-In the output, you'll find options to open the app in a
+La carpeta [FIREBASE](FIREBASE/) incluye la documentación de reglas de la base de datos y de almacenamiento:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- [REGLASDB.md](FIREBASE/REGLASDB.md)
+- [REGLASSTORAGE.md](FIREBASE/REGLASSTORAGE.md)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Estos archivos están disponibles para facilitar la revisión del código, así como para apoyar la clonación y configuración del proyecto en entorno local.
 
-## Get a fresh project
+## Nota
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Al tratarse de una versión inacabada, es posible encontrar funcionalidades incompletas, código en desarrollo y elementos pendientes de integración.
